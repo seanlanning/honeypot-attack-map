@@ -2,7 +2,7 @@
 
 An end-to-end security data pipeline: raw honeypot logs go in, and a live-style threat map comes out. Each attack is mapped to MITRE ATT&CK.
 
-**Live dashboard:** PASTE-YOUR-PUBLIC-ARTIFACT-LINK-HERE
+**Live dashboard:** (https://seanlanning.github.io/honeypot-attack-map)
 
 ![Attack map](Screenshot%202026-12-07%20112257.png)
 
