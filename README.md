@@ -4,7 +4,7 @@ An end-to-end security data pipeline: raw honeypot logs go in, and a live-style 
 
 **Live dashboard:** PASTE-YOUR-PUBLIC-ARTIFACT-LINK-HERE
 
-![Attack map](screenshot.png)
+![Attack map](Screenshot%202026-12-07%20112257.png)
 
 ## What it does
 - Ingests real connection attempts against AWS honeypots ([Kaggle: AWS Honeypot Attack Data](https://www.kaggle.com/datasets/casimian2000/aws-honeypot-attack-data))
