@@ -42,4 +42,4 @@ Databricks Free Edition · PySpark · Delta Lake · Unity Catalog Volumes · HTM
 Deploy my own Cowrie honeypot and stream live data through the same pipeline.
 
 ---
-Built by Sean Lanning · [LinkedIn](https://www.linkedin.com/in/sean-lanning-628893443)
+Built by Sean Lanning · [LinkedIn](https://www.linkedin.com/in/seanlanning)
